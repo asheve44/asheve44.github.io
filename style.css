@@ -1,0 +1,54 @@
+/* Week 04: Google Arts & Culture Art Palette
+   https://artsexperiments.withgoogle.com/artpalette/colors/e7e4dc-833d3f-a37964-79735c-b4a982
+   Cream #E7E4DC | Burgundy #833D3F | Terracotta #A37964
+   Olive #79735C | Taupe #B4A982
+*/
+
+body {
+    background-color: #E7E4DC;
+    color: #79735C;
+    font-family: Georgia, serif;
+    line-height: 1.7;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 36px;
+    border-top: 8px solid #833D3F;
+    border-bottom: 8px solid #B4A982;
+    background-color: #E7E4DC;
+}
+
+h1 {
+    color: #833D3F;
+    font-size: 2.5rem;
+    margin: 0 0 16px;
+}
+
+h2 {
+    color: #A37964;
+    margin-top: 28px;
+}
+
+p, li {
+    color: #79735C;
+    font-size: 1.05rem;
+}
+
+a {
+    color: #833D3F;
+    font-weight: bold;
+}
+
+a:hover, a:focus {
+    color: #A37964;
+}
+
+@media (max-width: 600px) {
+    body { padding: 16px; }
+    main { padding: 18px; }
+    h1 { font-size: 2rem; }
+}
